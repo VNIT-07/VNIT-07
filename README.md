@@ -7,7 +7,7 @@ Machine Learning Enthusiast
 
 <div align="center">
 
-![Profile Header](asset.svg)
+<!-- [Profile Header](asset.svg) -->
 
 </div>
 
